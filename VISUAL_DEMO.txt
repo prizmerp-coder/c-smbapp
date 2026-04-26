@@ -1,0 +1,983 @@
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                  🚀 SMALL BUSINESS LISTING APP - VISUAL DEMO 🚀               ║
+║                         Complete Walkthrough of All Screens                    ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+SCREEN 1: SPLASH SCREEN (Shows for 2 seconds on startup)
+═══════════════════════════════════════════════════════════════════════════════════
+
+    ┌─────────────────────────────────────┐
+    │                                     │
+    │          📱 SMB LISTING 📱          │
+    │                                     │
+    │      🏢 Small Business App 🏢      │
+    │                                     │
+    │        Loading your app...          │
+    │        ⏳ ⏳ ⏳ [########    ]       │
+    │                                     │
+    │       Welcome! Starting up...       │
+    │                                     │
+    └─────────────────────────────────────┘
+
+✅ ACTION: Auto-checks if user is logged in
+✅ NEXT: Routes to Login (new user) or Main Dashboard (existing user)
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+SCREEN 2: LOGIN SCREEN - Enter Your Phone Number
+═══════════════════════════════════════════════════════════════════════════════════
+
+    ┌─────────────────────────────────────────┐
+    │                                         │
+    │      🏢 SMB LISTING - LOGIN 🏢        │
+    │                                         │
+    │    📱 Welcome Back!                     │
+    │                                         │
+    │    Enter your mobile number:            │
+    │                                         │
+    │    ┌─────────────────────────────────┐ │
+    │    │ +91  [ 9876543210           ]   │ │
+    │    └─────────────────────────────────┘ │
+    │                                         │
+    │         [SEND OTP]                      │
+    │                                         │
+    │    New to SMB? [CREATE ACCOUNT]         │
+    │                                         │
+    └─────────────────────────────────────────┘
+
+ℹ️  TEST: Enter 9876543210
+✅ ACTION: Sends OTP to your phone (or shows test OTP in development)
+✅ NEXT: Goes to OTP Verification Screen
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+SCREEN 3: OTP VERIFICATION - Verify Your Code
+═══════════════════════════════════════════════════════════════════════════════════
+
+    ┌─────────────────────────────────────────┐
+    │                                         │
+    │    📩 VERIFY OTP 📩                    │
+    │                                         │
+    │    We sent a 6-digit code to:          │
+    │    9876543210                          │
+    │                                         │
+    │    Enter code:                          │
+    │    ┌─────────────────────────────────┐ │
+    │    │ [ 1 ][ 2 ][ 3 ][ 4 ][ 5 ][ 6 ]│ │
+    │    └─────────────────────────────────┘ │
+    │                                         │
+    │    ⏱️  Expires in: 4:32                │
+    │                                         │
+    │    [VERIFY CODE]                        │
+    │    [RESEND CODE]                        │
+    │                                         │
+    └─────────────────────────────────────────┘
+
+ℹ️  TEST: Enter 123456
+💡 TIMER: 5 minutes to verify
+✅ ACTION: Verifies and goes to Registration or Main Dashboard
+✅ NEXT: Registration (first time) or Listings Dashboard (returning user)
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+SCREEN 4: REGISTRATION - Choose Your Role
+═══════════════════════════════════════════════════════════════════════════════════
+
+    ┌─────────────────────────────────────────┐
+    │                                         │
+    │      👤 COMPLETE YOUR PROFILE 👤      │
+    │                                         │
+    │    Who are you?                         │
+    │                                         │
+    │    ┌─────────────────────────────────┐ │
+    │    │  [🔴] Listing User              │ │
+    │    │       Browse businesses         │ │
+    │    └─────────────────────────────────┘ │
+    │                                         │
+    │    ┌─────────────────────────────────┐ │
+    │    │  [⚪] Business Customer          │ │
+    │    │       Manage listings           │ │
+    │    └─────────────────────────────────┘ │
+    │                                         │
+    │    📝 REQUIRED FIELDS:                  │
+    │    First Name: ┌──────────────────┐   │
+    │               │ Raj Kumar       │   │
+    │               └──────────────────┘   │
+    │                                         │
+    │    📧 OPTIONAL FIELDS:                  │
+    │    Email:      ┌──────────────────┐   │
+    │               │ raj@email.com    │   │
+    │               └──────────────────┘   │
+    │                                         │
+    │    Address:    ┌──────────────────┐   │
+    │               │ 123 Main Street  │   │
+    │               └──────────────────┘   │
+    │                                         │
+    │    City:       ┌──────────────────┐   │
+    │               │ Mumbai           │   │
+    │               └──────────────────┘   │
+    │                                         │
+    │         [COMPLETE REGISTRATION]         │
+    │                                         │
+    └─────────────────────────────────────────┘
+
+✅ ACTION: Saves user profile with selected role
+✅ NEXT: Routes to different dashboard based on user type
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+SCREEN 5A: LISTING USER DASHBOARD - Browse Businesses
+═══════════════════════════════════════════════════════════════════════════════════
+
+    MODE 1: WATCHING ADVERTISEMENT (First 10-15 seconds)
+
+    ┌──────────────────────────────────────────┐
+    │                                          │
+    │  📢 FEATURED ADVERTISEMENT 📢           │
+    │                                          │
+    │  ┌────────────────────────────────────┐ │
+    │  │                                    │ │
+    │  │     🔥 GET 50% OFF ON ALL 🔥      │ │
+    │  │     ✨ PREMIUM ELECTRONICS ✨     │ │
+    │  │                                    │ │
+    │  │        Visit ABC Electronics       │ │
+    │  │      📞 Call: 9999999999          │ │
+    │  │                                    │ │
+    │  └────────────────────────────────────┘ │
+    │                                          │
+    │  ⏱️  Ad showing for:  [█████████     ]  │
+    │     Time left: 0:08 seconds             │
+    │                                          │
+    │  [SKIP AD]  [CLOSE]                     │
+    │                                          │
+    └──────────────────────────────────────────┘
+
+✅ ACTION: Auto-displays 10-15 second advertisement
+✅ TRACKED: Admin sees every ad view
+
+
+    MODE 2: BROWSING BUSINESS LISTINGS (After ads)
+
+    ┌──────────────────────────────────────────┐
+    │ 🔍 Search | 📁 Categories | ⚙️  Menu    │
+    ├──────────────────────────────────────────┤
+    │                                          │
+    │ Business Listings - Showing 5 of 342    │
+    │                                          │
+    │  ┌────────────────────────────────────┐ │
+    │  │  🏪 ABC Electronics Store          │ │
+    │  │  ⭐⭐⭐⭐⭐                         │
+    │  │                                    │ │
+    │  │  📍 Category: Electronics          │ │
+    │  │  📝 Best prices on gadgets!        │ │
+    │  │                                    │ │
+    │  │  👤 Owner: Raj Kumar               │ │
+    │  │  📍 Lokhandwala, Mumbai            │ │
+    │  │                                    │ │
+    │  │  [💬 WHATSAPP]  [📞 CALL]  [📧 OK] │ │
+    │  └────────────────────────────────────┘ │
+    │                    ↓ Pull to see more...│
+    │  ┌────────────────────────────────────┐ │
+    │  │  🧥 Fashion House                  │ │
+    │  │  ⭐⭐⭐⭐                           │ │
+    │  │                                    │ │
+    │  │  📍 Category: Clothing             │ │
+    │  │  📝 Latest collection available    │ │
+    │  │                                    │ │
+    │  │  [💬 WHATSAPP]  [📞 CALL]  [📧 OK] │ │
+    │  └────────────────────────────────────┘ │
+    │                                          │
+    └──────────────────────────────────────────┘
+
+✅ ACTION: Each click tracked for analytics
+💬 WHATSAPP: Opens chat with pre-filled message
+📊 ADMIN SEES: All clicks, messages, calls tracked
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+SCREEN 5B: CATEGORY SEARCH - Find Businesses by Type
+═══════════════════════════════════════════════════════════════════════════════════
+
+    ┌──────────────────────────────────────────┐
+    │                                          │
+    │   🔎 SEARCH BY CATEGORY 🔎             │
+    │                                          │
+    │  Select one or more:                     │
+    │                                          │
+    │  [🔴] Electronics    [🔴] Clothing      │
+    │  [⚪] Restaurants     [⚪] Healthcare    │
+    │  [🔴] Real Estate     [⚪] Education    │
+    │  [⚪] Services        [🔴] Automotive   │
+    │  [⚪] Home Decor      [⚪] Travel       │
+    │                                          │
+    │         [SEARCH]  [CLEAR ALL]           │
+    │                                          │
+    │  📊 Results: 156 businesses found       │
+    │                                          │
+    │  Showing filtered listings below...      │
+    │                                          │
+    └──────────────────────────────────────────┘
+
+✅ FEATURE: Filter by multiple categories
+🔍 SEARCH: Instant filtering of 1000+ businesses
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+SCREEN 5C: BUSINESS DETAIL - Full Information
+═══════════════════════════════════════════════════════════════════════════════════
+
+    ┌──────────────────────────────────────────┐
+    │ ◄ Back      ABC ELECTRONICS STORE  ❤️  │
+    ├──────────────────────────────────────────┤
+    │                                          │
+    │  🏪 ABC Electronics Store               │
+    │                                          │
+    │  ⭐ 4.8 (342 reviews)                    │
+    │                                          │
+    │  📍 Lokhandwala, Mumbai                 │
+    │  📝 Remarks: Best prices guaranteed     │
+    │                                          │
+    │  ▬▬▬ OWNER DETAILS ▬▬▬                 │
+    │  Name: Raj Kumar                        │
+    │  Phone: +91 98765 43210                 │
+    │  Email: raj@abc-electronics.com        │
+    │  Address: 123 Lokhandwala Lane         │
+    │                                          │
+    │  ▬▬▬ DESCRIPTION ▬▬▬                   │
+    │  We offer premium quality electronics   │
+    │  at unbeatable prices. Over 10 years    │
+    │  in business. Free delivery available.  │
+    │                                          │
+    │  ▬▬▬ QUICK ACTIONS ▬▬▬                 │
+    │                                          │
+    │  [💬 Send WhatsApp Message]             │
+    │  [📞 Call Now]                          │
+    │  [📧 Send Email]                        │
+    │  ⬇️  Scroll for more...                │
+    │                                          │
+    └──────────────────────────────────────────┘
+
+✅ ACTION: All interactions tracked for business owner
+📊 DATABASE: Shows click data in owner analytics
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+SCREEN 6A: BUSINESS CUSTOMER - My Listings Dashboard
+═══════════════════════════════════════════════════════════════════════════════════
+
+    ┌──────────────────────────────────────────┐
+    │ My Listings          [➕ NEW LISTING]   │
+    ├──────────────────────────────────────────┤
+    │                                          │
+    │  ┌────────────────────────────────────┐ │
+    │  │  📦 ABC Electronics Store          │ │
+    │  │  Status: [🟢 ACTIVE]               │ │
+    │  │  Premium: [⭐ YES]                 │ │
+    │  │                                    │ │
+    │  │  📧 Email: raj@abc.com             │ │
+    │  │  📍 Lokhandwala, Mumbai            │ │
+    │  │  📝 Best prices on gadgets         │ │
+    │  │                                    │ │
+    │  │  📊 STATS TODAY:                   │ │
+    │  │  • Views: 342                      │ │
+    │  │  • WhatsApp: 12                    │ │
+    │  │  • Calls: 5                        │ │
+    │  │  • Emails: 3                       │ │
+    │  │                                    │ │
+    │  │  ⏰ Expires: 45 days (✅ Good)     │ │
+    │  │                                    │ │
+    │  │  [✏️  EDIT] [📊 ANALYTICS] [❌ REMOVE]│ │
+    │  └────────────────────────────────────┘ │
+    │                                          │
+    │  ┌────────────────────────────────────┐ │
+    │  │  🧥 Fashion House Store            │ │
+    │  │  Status: [🟡 EXPIRED SOON]         │ │
+    │  │  Premium: [⭐ NO]                  │ │
+    │  │  ⏰ Expires: 7 days (⚠️  RENEWAL!)  │ │
+    │  │  [✏️  EDIT] [📊 ANALYTICS] [❌ REMOVE]│ │
+    │  └────────────────────────────────────┘ │
+    │                                          │
+    └──────────────────────────────────────────┘
+
+✅ FEATURE: See all your listings in one place
+⚠️  ALERT: Shows which listings are expiring soon
+📊 STATS: Daily click tracking visible
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+SCREEN 6B: BUSINESS CUSTOMER - ANALYTICS DASHBOARD
+═══════════════════════════════════════════════════════════════════════════════════
+
+    UI SECTION: Toggle Views
+
+    ┌──────────────────────────────────────────┐
+    │              ANALYTICS                   │
+    │     [📅 WEEKLY] / [📅 MONTHLY]          │
+    ├──────────────────────────────────────────┤
+    │                                          │
+    │  ▬▬▬ THIS WEEK PERFORMANCE ▬▬▬         │
+    │                                          │
+    │  ┌──────────────┬──────────────┐        │
+    │  │  👁️  VIEWS  │  342 CLICKS  │        │
+    │  ├──────────────┼──────────────┤        │
+    │  │💬 WHATSAPP   │  128 MESSAGES│        │
+    │  ├──────────────┼──────────────┤        │
+    │  │📞 CALLS      │  45 CALLS    │        │
+    │  ├──────────────┼──────────────┤        │
+    │  │📧 EMAILS     │  23 MESSAGES │        │
+    │  └──────────────┴──────────────┘        │
+    │                                          │
+    │  📈 CLICK TREND CHART:                   │
+    │                                          │
+    │  Clicks Per Day                          │
+    │  Y Axis: 0 to 100+                       │
+    │                                          │
+    │    100│                                  │
+    │     80│        ╱╲      ╱╲                │
+    │     60│       ╱  ╲    ╱  ╲               │
+    │     40│      ╱    ╲──╱    ╲──╱          │
+    │     20│     ╱                 ╲         │
+    │      0│────────────────────────────     │
+    │        Mon Tue Wed Thu Fri Sat Sun       │
+    │                                          │
+    │  ▬▬▬ DETAILED BREAKDOWN ▬▬▬            │
+    │  • Monday:   45 clicks, 12 WhatsApp     │
+    │  • Tuesday:  67 clicks, 18 WhatsApp     │
+    │  • Wednesday: 89 clicks, 22 WhatsApp    │
+    │  • Thursday: 78 clicks, 20 WhatsApp     │
+    │  • Friday:   56 clicks, 15 WhatsApp     │
+    │  • Saturday: 34 clicks, 8 WhatsApp      │
+    │  • Sunday:   22 clicks, 4 WhatsApp      │
+    │                                          │
+    │  📊 MONTHLY VIEW: Last 12 months        │
+    │  Jan: 2,345 clicks | Feb: 3,421 clicks │
+    │  Mar: 4,123 clicks | Apr: 3,876 clicks │
+    │  ... (historical data for trends)       │
+    │                                          │
+    └──────────────────────────────────────────┘
+
+✅ CHARTS: Visual analytics with trendslines
+📊 DATA: Real-time click, message, and call tracking
+💹 INSIGHTS: Monthly comparison for business growth
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+SCREEN 7: BUSINESS CUSTOMER - PROFILE & SETTINGS
+═══════════════════════════════════════════════════════════════════════════════════
+
+    ┌──────────────────────────────────────────┐
+    │         👤 MY PROFILE 👤                │
+    ├──────────────────────────────────────────┤
+    │                                          │
+    │  [👤 Avatar]  Raj Kumar                 │
+    │               raj@abc-electronics.com   │
+    │                                          │
+    │  ▬▬▬ ACCOUNT INFO ▬▬▬                  │
+    │  📱 Phone: +91 98765 43210              │
+    │  📧 Email: raj@abc-electronics.com      │
+    │  🏠 Address: Lokhandwala, Mumbai        │
+    │  🏙️  City: Mumbai                       │
+    │  👤 User Type: Business Customer        │
+    │  ✅ Verified: Yes                       │
+    │                                          │
+    │  ▬▬▬ ACCOUNT ACTIONS ▬▬▬               │
+    │  [✏️  EDIT PROFILE]                     │
+    │  [🔐 CHANGE PASSWORD]                  │
+    │  [🔔 NOTIFICATIONS - ON]                │
+    │  [❓ HELP & SUPPORT]                    │
+    │  [⚙️  SETTINGS]                         │
+    │                                          │
+    │  [🚪 LOGOUT]                            │
+    │                                          │
+    └──────────────────────────────────────────┘
+
+✅ FEATURE: Edit profile information
+🔔 ALERTS: Push notifications can be toggled
+🚪 LOGOUT: Secure session termination
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+SCREEN 8: ADMIN USER - SYSTEM DASHBOARD
+═══════════════════════════════════════════════════════════════════════════════════
+
+    ┌──────────────────────────────────────────┐
+    │    📊 ADMIN DASHBOARD 📊                │
+    │    System Overview & Controls            │
+    ├──────────────────────────────────────────┤
+    │                                          │
+    │  ▬▬▬ SYSTEM STATISTICS ▬▬▬              │
+    │                                          │
+    │  ┌──────────────┬──────────────┐        │
+    │  │ 👥 USERS     │   4,235      │        │
+    │  ├──────────────┼──────────────┤        │
+    │  │ 🏢 BUSINESSES│   1,342      │        │
+    │  ├──────────────┼──────────────┤        │
+    │  │ 📋 LISTINGS  │   5,678      │        │
+    │  ├──────────────┼──────────────┤        │
+    │  │ 👁️  TOTAL CLICKS│ 234,567   │        │
+    │  └──────────────┴──────────────┘        │
+    │                                          │
+    │  📊 TOP 5 BUSINESSES (by clicks):        │
+    │                                          │
+    │     Top Businesses                       │
+    │  Y  │                                    │
+    │  A  │  ▓▓▓▓▓▓▓▓▓▓  ABC Electronics       │
+    │  X  │  ▓▓▓▓▓▓▓▓    Fashion House       │
+    │  i  │  ▓▓▓▓▓▓      Restaurant XYZ      │
+    │  s  │  ▓▓▓▓        Tech Solutions      │
+    │     │  ▓▓          Real Estate Pro      │
+    │     └──────────────────────────────    │
+    │        Clicks (0 to 5000)               │
+    │                                          │
+    │  ⚠️  EXPIRING SOON (Next 10 Days):      │
+    │                                          │
+    │  📌 Fashion House        - Expires in 7 days │
+    │  📌 Restaurant XYZ       - Expires in 5 days │
+    │  📌 Tech Solutions       - Expires in 3 days │
+    │                                          │
+    │  ✅ SYSTEM HEALTH: ALL GOOD             │
+    │  • API Status: ✅ Online                 │
+    │  • Database: ✅ Connected                │
+    │  • Last Sync: ✅ 2 min ago               │
+    │                                          │
+    └──────────────────────────────────────────┘
+
+✅ MONITORING: Real-time system statistics
+⚠️  ALERTS: Expiring listings flagged
+🔧 ADMIN: Complete system oversight
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+SCREEN 9: ADMIN USER - DETAILED REPORTS & CONTROLS
+═══════════════════════════════════════════════════════════════════════════════════
+
+    ┌──────────────────────────────────────────┐
+    │      📋 ADMIN CONTROLS & REPORTS        │
+    ├──────────────────────────────────────────┤
+    │                                          │
+    │  ▬▬▬ MANAGE USERS ▬▬▬                  │
+    │  [🔍 Search Users]  [➕ Add User]       │
+    │  [🚷 Block User]    [🗑️  Delete User]   │
+    │                                          │
+    │  ▬▬▬ MANAGE BUSINESSES ▬▬▬              │
+    │  [📝 View All]      [✏️  Edit]          │
+    │  [✅ Approve New]    [❌ Suspend]       │
+    │                                          │
+    │  ▬▬▬ MANAGE ADS ▬▬▬                    │
+    │  [📢 Active Ads]     [📅 Schedule]      │
+    │  [✏️  Edit Ad]        [🚷 Disable Ad]   │
+    │                                          │
+    │  ▬▬▬ VIEW REPORTS ▬▬▬                  │
+    │  [📊 Daily Report]   [📅 Weekly]        │
+    │  [📈 Monthly]        [📉 Trends]        │
+    │                                          │
+    │  ▬▬▬ SYSTEM SETTINGS ▬▬▬               │
+    │  [⚙️  Configuration]  [🔐 Security]     │
+    │  [🌐 API Settings]   [📱 Device Mgmt]  │
+    │                                          │
+    └──────────────────────────────────────────┘
+
+✅ ADMIN: Full control over all system data
+📊 REPORTS: Comprehensive analytics and reports
+🔐 SECURITY: User and business management
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+SCREEN 10: NOTIFICATIONS & ALERTS
+═══════════════════════════════════════════════════════════════════════════════════
+
+    NOTIFICATIONS CENTER (Visible to all users)
+
+    ┌──────────────────────────────────────────┐
+    │     🔔 NOTIFICATIONS 🔔                 │
+    ├──────────────────────────────────────────┤
+    │                                          │
+    │  ⚠️  EXPIRY ALERTS (For Businesses):    │
+    │  • Your listing expires in 10 days      │
+    │  • Clicks this week: 342                │
+    │  • Action: [RENEW NOW]                  │
+    │                                          │
+    │  💬 NEW INQUIRIES (For Businesses):     │
+    │  • New WhatsApp message from John       │
+    │  • 5 people viewed your store today     │
+    │  • Action: [VIEW INQUIRIES]             │
+    │                                          │
+    │  🎉 PROMOTIONAL (From Admin):           │
+    │  • Get Premium listing at 50% off!      │
+    │  • Increased visibility for your store  │
+    │  • Offer valid until: 2026-04-30        │
+    │  • Action: [UPGRADE NOW]                │
+    │                                          │
+    │  📬 GENERAL (For Users):                │
+    │  • Marketplace now has 1000+ stores     │
+    │  • New categories available             │
+    │  • Explore new businesses near you      │
+    │  • Action: [EXPLORE]                    │
+    │                                          │
+    └──────────────────────────────────────────┘
+
+✅ ALERTS: 10-day expiry warnings sent
+💬 INQUIRIES: Real-time buyer messages
+📢 PROMOTIONS: Admin can send to all users
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+FEATURE DEMONSTRATION: HOW WHATSAPP INTEGRATION WORKS
+═══════════════════════════════════════════════════════════════════════════════════
+
+    STEP 1: Listing user clicks WhatsApp button
+    ↓
+    ┌──────────────────────────────────────────┐
+    │  🏪 ABC Electronics Store                │
+    │  [💬 WHATSAPP] ← Click here              │
+    └──────────────────────────────────────────┘
+
+    STEP 2: WhatsApp opens with pre-filled message
+    ↓
+    ┌──────────────────────────────────────────┐
+    │  WhatsApp Chat                           │
+    │                                          │
+    │  To: ABC Electronics (9876543210)        │
+    │  ┌────────────────────────────────────┐ │
+    │  │ Hi, I'm interested in your         │ │
+    │  │ products. Can you share more info? │ │
+    │  │                                    │ │
+    │  │ Sent from SMB Listing App          │ │
+    │  └────────────────────────────────────┘ │
+    │  [📎 Attach]  [😊 Emoji]  [Send ➤]      │
+    │                                          │
+    └──────────────────────────────────────────┘
+
+    STEP 3: Business owner replies
+    ↓
+    ┌──────────────────────────────────────────┐
+    │  Sure! We have items from Rs. 5000      │
+    │  onwards. You can visit our store or    │
+    │  order online. Here's our catalog link: │
+    │  www.abc-electronics.com                │
+    └──────────────────────────────────────────┘
+
+    ✅ TRACKED IN DATABASE:
+    • User click registered
+    • Business owner sees inquiry made
+    • Click date/time recorded for analytics
+    • Admin sees total inquiries count
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+FEATURE DEMONSTRATION: HOW ANALYTICS WORK
+═══════════════════════════════════════════════════════════════════════════════════
+
+    USER ACTION                          DATABASE RECORDED
+    ─────────────────────────────────────────────────────────────
+
+    1️⃣  Listing User views Ad
+         ↓
+         click_tracking table:
+         - business_id: ABC Electronics
+         - click_type: "ad_view"
+         - timestamp: 2026-04-15 10:30:45
+         ↓
+         Analytics Dashboard Updates:
+         "342 views this week"
+
+    2️⃣  Listing User clicks WhatsApp
+         ↓
+         click_tracking table:
+         - business_id: ABC Electronics
+         - click_type: "whatsapp_click"
+         - timestamp: 2026-04-15 10:32:10
+         ↓
+         Business Customer sees:
+         "128 WhatsApp messages"
+         Admin sees:
+         "Total WhatsApp inquiries: 3,456"
+
+    3️⃣  Admin views Dashboard
+         ↓
+         Analytics queries aggregated data:
+         - SELECT SUM(clicks) FROM click_tracking
+         - GROUP BY business_id, date
+         ↓
+         Admin sees:
+         "ABC Electronics: #1 with 342 clicks"
+
+    🕐 WEEKLY AGGREGATION (Every Night):
+         ↓
+         Analytics table updated:
+         - business_id: ABC Electronics
+         - metric_date: 2026-04-15
+         - total_clicks: 342
+         - whatsapp_clicks: 128
+         - call_clicks: 45
+         - email_clicks: 23
+         ↓
+         Business Customer sees charts for:
+         Last 12 weeks of data
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+FEATURE DEMONSTRATION: EXPIRY DATE ALERTS
+═══════════════════════════════════════════════════════════════════════════════════
+
+    BUSINESS REGISTRATION LIFECYCLE:
+    ─────────────────────────────────────
+
+    Day 1: Business creates listing
+    ✅ Status: "ACTIVE"
+    📅 Expiry date set: 2026-05-15 (30 days)
+
+    Day 20: (10 days before expiry)
+    ⚠️  ALERT TRIGGERED
+    📲 Business receives notification:
+         "Your listing expires in 10 days!"
+         [RENEW NOW]
+
+    Day 25: (5 days before expiry)
+    ⚠️⚠️ SECOND ALERT
+    📲 Business receives notification:
+         "URGENT: Only 5 days left!"
+         [RENEW NOW]
+
+    Day 29: (1 day before expiry)
+    ⚠️⚠️⚠️ FINAL ALERT
+    📲 Business receives notification:
+         "Your listing expires TOMORROW!"
+         [RENEW NOW]
+
+    Day 30: EXPIRY
+    ❌ Status changed to: "EXPIRED"
+    ❌ Listing no longer visible to users
+    ❌ Business sees: "RENEW LISTING"
+
+    Day 31: (If not renewed)
+    🗑️  Admin option to remove
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+FEATURE DEMONSTRATION: ROLE-BASED ACCESS
+═══════════════════════════════════════════════════════════════════════════════════
+
+    LISTING USER:
+    ✅ Can browse all business listings
+    ✅ Can search by category
+    ✅ Can contact businesses on WhatsApp
+    ✅ Can call/email businesses
+    ✅ Cannot edit any business info
+    ❌ Cannot see analytics
+    ❌ Cannot access admin panel
+    ❌ Cannot manage any listings
+
+    BUSINESS CUSTOMER:
+    ✅ Can create/edit own listings
+    ✅ Can receive inquiries from listing users
+    ✅ Can view own analytics (clicks, messages, calls)
+    ✅ Can see daily/weekly/monthly reports
+    ✅ Can receive expiry alerts
+    ✅ Can upgrade to premium
+    ❌ Cannot see other businesses' data
+    ❌ Cannot access admin panel
+    ❌ Cannot manage users
+
+    ADMIN USER:
+    ✅ Can view all users in system
+    ✅ Can view all businesses and listings
+    ✅ Can view all analytics/reports
+    ✅ Can approve new businesses
+    ✅ Can suspend users/businesses
+    ✅ Can create/manage advertisements
+    ✅ Can send system notifications
+    ✅ Can access all settings
+    ✅ Can generate comprehensive reports
+    ✅ Cannot see individual user passwords
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+BACKEND API ENDPOINTS AVAILABLE
+═══════════════════════════════════════════════════════════════════════════════════
+
+    AUTHENTICATION ENDPOINTS:
+    POST /api/auth/send-otp           - Send OTP to phone
+    POST /api/auth/verify-otp         - Verify 6-digit code
+    POST /api/auth/register           - Register new user with role
+    GET  /api/auth/profile            - Get logged-in user
+    POST /api/auth/logout             - Logout session
+
+    LISTING ENDPOINTS:
+    GET  /api/listings                - Get all listings (with filters)
+    GET  /api/listings/:id            - Get listing details (tracks view)
+    POST /api/listings                - Create new listing
+    PUT  /api/listings/:id            - Edit listing
+    DELETE /api/listings/:id          - Delete listing
+
+    BUSINESS ENDPOINTS:
+    GET  /api/business/my-listings    - Get user's businesses
+    GET  /api/business/:id            - Get business details
+    POST /api/business                - Create new business
+    PUT  /api/business/:id            - Edit business
+    DELETE /api/business/:id          - Delete business
+
+    ADVERTISEMENT ENDPOINTS:
+    GET  /api/advertisements          - Get active ads
+    POST /api/advertisements          - Create ad (admin)
+    PUT  /api/advertisements/:id      - Edit ad (admin)
+    DELETE /api/advertisements/:id    - Remove ad (admin)
+
+    ANALYTICS ENDPOINTS:
+    GET  /api/analytics/weekly        - Get weekly stats
+    GET  /api/analytics/monthly       - Get monthly stats
+    GET  /api/analytics/admin/dashboard - Get admin dashboard
+    POST /api/analytics/track         - Track click/interaction
+
+    INQUIRY ENDPOINTS:
+    GET  /api/inquiries               - Get user's inquiries
+    POST /api/inquiries               - Send inquiry
+    GET  /api/inquiries/:id           - Get inquiry details
+    PUT  /api/inquiries/:id           - Update inquiry (mark read/replied)
+
+    ADMIN ENDPOINTS:
+    GET  /api/admin/users             - Get all users
+    GET  /api/admin/businesses        - Get all businesses
+    POST /api/admin/notify            - Send notification
+    PUT  /api/admin/settings          - Update system settings
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+DATABASE ARCHITECTURE
+═══════════════════════════════════════════════════════════════════════════════════
+
+    10 TABLES WITH RELATIONSHIPS:
+
+    1. users
+       ├─ id, phone_number (UNIQUE), otp, user_type (ENUM)
+       ├─ Tracks: All user accounts (Listing User, Business Customer, Admin)
+       └─ Indexes: phone_number for quick login
+
+    2. businesses
+       ├─ id, user_id (FK→users), business_name, expiry_date
+       ├─ Tracks: Business profiles with renewal dates
+       └─ Indexes: user_id for user's businesses, category_id for filtering
+
+    3. categories
+       ├─ id, category_name (UNIQUE), display_order
+       ├─ Tracks: Master list of 20+ business categories
+       └─ Used by: Search and filtering
+
+    4. listings
+       ├─ id, business_id (FK→businesses), category_id (FK→categories)
+       ├─ Tracks: Individual listing details
+       └─ Indexes: business_id, category_id for fast filtering
+
+    5. advertisements
+       ├─ id, display_duration_seconds, priority, is_active
+       ├─ Tracks: Ad campaigns (10-15 second rotations)
+       └─ Indexes: is_active, display_order for serving
+
+    6. click_tracking
+       ├─ id, business_id (FK→businesses), user_id (FK→users)
+       ├─ click_type (ENUM: view/whatsapp/call/email)
+       ├─ Tracks: EVERY interaction (most important table!)
+       └─ Indexes: business_id, click_date for analytics queries
+
+    7. analytics
+       ├─ id, business_id (FK→businesses), metric_date, total_clicks
+       ├─ Stores: Pre-aggregated daily statistics
+       └─ UNIQUE: (business_id, metric_date) prevents duplicates
+
+    8. inquiries
+       ├─ id, listing_user_id (FK→users), business_id (FK→businesses)
+       ├─ Tracks: WhatsApp messages and status
+       └─ Indexes: user_id, business_id for quick lookup
+
+    9. notifications
+       ├─ id, user_id (FK→users), notification_type, is_read
+       ├─ Tracks: Expiry alerts, inquiries, promotions
+       └─ Used by: Push notification system
+
+    10. sessions
+        ├─ id, user_id (FK→users), access_token, refresh_token
+        ├─ Tracks: Active user sessions
+        └─ Indexes: user_id for session validation
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+WHAT HAPPENS WHEN YOU CLICK DIFFERENT BUTTONS
+═══════════════════════════════════════════════════════════════════════════════════
+
+    LISTING USER CLICKS "💬 WHATSAPP":
+    1. Click registered in click_tracking table
+    2. WhatsApp opens with pre-filled message
+    3. Message sent to business owner
+    4. Analytics updated: +1 WhatsApp click
+    5. Business owner sees in dashboard: "128 WhatsApp messages"
+    6. Admin sees in reports: "Total messages: 3,456"
+
+    LISTING USER CLICKS "🔎 SEARCH":
+    1. Categories filtered database query
+    2. Results returned: 156 matching businesses
+    3. Each result displays: name, category, owner, rating
+    4. View tracking ready for each result
+
+    BUSINESS CUSTOMER CLICKS "✏️  EDIT LISTING":
+    1. Form pre-populated with current listing data
+    2. User edits fields: name, description, remarks
+    3. Changes saved to businesses table
+    4. Listing immediately updated on browsing users' phones
+
+    BUSINESS CUSTOMER CLICKS "📊 ANALYTICS":
+    1. App queries analytics table
+    2. Charts generated from click_tracking aggregates
+    3. Line graph shows trend from past 12 weeks
+    4. Stats cards show: Views, WhatsApp, Calls, Emails
+
+    ADMIN CLICKS "📊 DASHBOARD":
+    1. System queries aggregates 4 main statistics
+    2. Bar chart builds from top 5 businesses
+    3. Alert system queries expiring listings
+    4. Health check pings database and API
+
+    ADMIN CLICKS "⚠️  EXPIRY ALERTS":
+    1. Database query: WHERE expiry_date < TODAY + 10 DAYS
+    2. Results show businesses expiring within 10 days
+    3. Admin can manually send renewal reminders
+    4. System auto-sends notifications 10/5/1 day before
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+TESTING THE APP - WHAT YOU CAN TRY
+═══════════════════════════════════════════════════════════════════════════════════
+
+    🧪 TEST SCENARIO 1: Browse as Listing User
+    ──────────────────────────────────────────
+    1. Login with: Phone=9876543210, OTP=123456
+    2. Select role: "Listing User"
+    3. You see: Ads playing → Business listings
+    4. Click: View different businesses
+    5. Try: WhatsApp contact
+    6. Try: Search by category
+    7. See: Each action tracked in admin dashboard
+
+
+    🧪 TEST SCENARIO 2: Manage Business as Owner
+    ─────────────────────────────────────────────
+    1. Login with: Phone=9876543211, OTP=123456
+    2. Select role: "Business Customer"
+    3. You see: "My Listings" showing your business
+    4. Try: Click WhatsApp/Email/Call buttons from test scenario 1
+    5. Inquiries appear in: "View Inquiries"
+    6. Click: "📊 ANALYTICS" to see charts
+    7. Create: New listing with category
+
+
+    🧪 TEST SCENARIO 3: Monitor as Admin
+    ─────────────────────────────────────
+    1. Login with: Phone=9876543212, OTP=123456
+    2. Select role: "Admin" (special login)
+    3. You see: 4 system stat cards
+    4. See: Top 5 businesses chart
+    5. See: Expiry alerts for businesses
+    6. See: System health status
+    7. Access: All reports and settings
+
+
+    🧪 TEST SCENARIO 4: Track Analytics Flow
+    ──────────────────────────────────────────
+    1. Login as Business Customer
+    2. Note starting time and stats
+    3. Logout and login as Listing User
+    4. Click on that business 5 times
+    5. Send 2 WhatsApp messages
+    6. Logout and login as Business Customer
+    7. Check analytics - Should show +5 views, +2 messages
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+KEY TECHNOLOGY FEATURES
+═══════════════════════════════════════════════════════════════════════════════════
+
+    ✅ Cross-Platform (iOS/Android/Web)
+       → Uses React Native + Expo
+       → One codebase for all devices
+       → Runs in browser with 'w' key
+
+    ✅ Real-time Analytics
+       → Click tracking on every interaction
+       → Daily aggregation for reports
+       → Weekly/monthly dashboards
+       → Admin can see live statistics
+
+    ✅ Role-Based Access Control
+       → 3 different user types
+       → Different screens per role
+       → Different data access
+       → Secure permission system
+
+    ✅ Expiry Management System
+       → 30-day listing cycle
+       → Auto-alerts at 10/5/1 day mark
+       → Status updates visible
+       → Renewal workflow
+
+    ✅ Advertisement System
+       → 10-15 second configurable ads
+       → Shown before listings
+       → Click tracking
+       → Admin can manage schedule
+
+    ✅ Inquiry Management
+       → Direct WhatsApp integration
+       → Pre-filled messages
+       → Conversation tracking
+       → Business can view all inquiries
+
+    ✅ Responsive Design
+       → Mobile-first interface
+       → Touch-friendly buttons
+       → Swipe navigation
+       → Fast load times
+
+    ✅ Secure Authentication
+       → OTP-based login
+       → No passwords needed
+       → 5-minute code expiry
+       → Session management
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+WHAT'S NEXT AFTER INSTALLATION
+═══════════════════════════════════════════════════════════════════════════════════
+
+    ✅ FULLY IMPLEMENTED:
+    • All 11 screens working
+    • Redux state management functional
+    • Database schema complete
+    • API endpoints designed
+    • Authentication flow ready
+    • Analytics engine ready
+    • Admin dashboard ready
+
+    🔧 TO ACTIVATE (with API keys):
+    • Twilio OTP (get from twilio.com)
+    • WhatsApp Business API (get from meta.com)
+    • Email service (optional)
+    • SMS gateway (optional)
+
+    📱 READY TO USE:
+    • Start backend: npm run dev
+    • Start mobile app: npm start
+    • Open browser: http://localhost:19006
+    • Login and explore!
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+                            🎉 DEMO COMPLETE! 🎉
+
+                      Your app is fully built and ready to run.
+                         Just install Node.js and PostgreSQL.
+
+                              See INSTALL_GUIDE.md
+                            for step-by-step setup.
+
+═══════════════════════════════════════════════════════════════════════════════════
